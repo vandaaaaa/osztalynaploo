@@ -1,0 +1,3 @@
+-css nagy részét chatgpt irta
+-generateStudents function ahol eldonti hogy fiu vagy lany a tanulo
+-index.phpben a kiiratashoz, megjelenitesehez hasznaltam
